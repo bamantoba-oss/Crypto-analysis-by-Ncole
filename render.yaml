@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: crypto-analysis-by-nycole
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_BASE
+        value: https://pro-api.coingecko.com/api/v3
